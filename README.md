@@ -21,4 +21,6 @@ Every flashcard (`[question, answer, "c01"]`) and question (`"id": "q01"`) has a
 ## Credits
 Summaries written from lectures. Guideline additions are marked and sourced on the site. Illustrations were generated for this site and labelled by hand.
 
+Photo of subconjunctival haemorrhage (`img/paediatrics/subconjunctival-haemorrhage.jpg`): Daniel Flather, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Subconjunctival_hemorrhage_eye.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), resized.
+
 Not a substitute for the lectures, current guidelines or clinical judgement. Doses are deliberately left out.

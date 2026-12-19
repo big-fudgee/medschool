@@ -99,6 +99,9 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px
 .tile{flex:1 1 140px;background:var(--soft);border-radius:10px;padding:12px 14px}
 .tile b{display:block;font:800 28px Manrope,sans-serif;color:var(--ink)}.tile span{font-size:13px;color:var(--mut)}
 
+/* real photos */
+.photo{display:block;width:100%;max-width:560px;height:auto;border-radius:10px}
+
 /* labelled illustrations */
 .feat h4{margin-bottom:12px}
 .feat .pic{position:relative;border-radius:10px;overflow:hidden;background:var(--soft);aspect-ratio:var(--ar,4/3)}
