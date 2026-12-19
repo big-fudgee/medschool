@@ -1,0 +1,623 @@
+<!-- Topic file: edit the summary HTML and the JSON below. -->
+<div class="topic-head"><h2>Recognising the critically ill child: respiratory failure and shock (PALS)</h2><div class="meta">Source: Lecture</div></div>
+<div class="key">
+  <h3>The five things to know</h3>
+  <ol>
+   <li>Children rarely arrest from a primary cardiac cause. Their arrest is usually <b>hypoxaemic</b>: the <b>last</b> step after respiratory failure or shock gets worse. Adults' arrests are more often <b>arrhythmogenic</b>.</li>
+   <li>So the aim is to <b>prevent arrest</b> by spotting and treating respiratory failure, shock and respiratory arrest early, above all with effective ventilation.</li>
+   <li>Outcome gap: correctly resuscitated respiratory arrest has <b>70–90%</b> survival, cardiorespiratory arrest <b>7–11%</b>. That makes cardiorespiratory arrest roughly 10 times worse.</li>
+   <li>Before any specific diagnosis or treatment, even when you know the disease: <b>ABCDE</b>.</li>
+   <li><b>Hypotension is a late sign.</b> Tachycardia and poor perfusion come first. Falling BP means decompensated shock.</li>
+  </ol>
+ </div>
+<div class="legend"><span class="t l">Lecture</span> translated from the Romanian slides · <span class="t g">Guideline</span> ERC 2025 · <span class="t c">Check</span> conflicts or needs verifying</div>
+<div class="summary">
+
+  <figure class="fig" style="margin-top:0">
+   <h4>The pathway to arrest, and where to stop it</h4>
+<pre class="mermaid">
+flowchart LR
+  A["Many causes:<br/>infection, dehydration,<br/>trauma, poisoning"] --> B["Respiratory failure"]
+  A --> C["Shock"]
+  B --> D["Cardiorespiratory failure<br/>gasping, bradycardia"]
+  C --> D
+  B -. "respiratory arrest:<br/>70–90% survive" .-> E(("Arrest"))
+  D --> F["Cardiorespiratory arrest<br/>7–11% survive"]
+  classDef stop fill:#e0533f,stroke:#e0533f,color:#fff
+  class F stop
+</pre>
+   <figcaption><span class="t l">Lecture</span> Every step left of arrest is a chance to intervene. Survival figures are the lecture's.</figcaption>
+  </figure>
+
+  <div class="cols">
+   <div>
+    <h3>Why it matters: outcome data</h3>
+    <div class="tiles">
+     <div class="tile"><b>70–90%</b><span>survive a correctly resuscitated respiratory arrest</span></div>
+     <div class="tile"><b>7–11%</b><span>survive cardiorespiratory arrest</span></div>
+     <div class="tile"><b>5–15%</b><span>of out-of-hospital arrests are VF</span></div>
+    </div>
+    <ul>
+     <li><span class="t l">Lecture</span> Unexpected death in children is usually from trauma, SIDS, respiratory causes or drowning. <b>VF is uncommon</b>: about 5–15% of out-of-hospital arrests.</li>
+     <li><span class="t l">Lecture</span> Out of hospital: 2–12% survival and 2–4% neurologically intact. Average survival to discharge is about 6.7%.</li>
+     <li><span class="t l">Lecture</span> In hospital: about 25% survival and 18% neurologically intact.</li>
+     <li><span class="t l">Lecture</span> Apart from effective CPR and early ECMO in selected patients, <b>no other procedure</b> improves survival after cardiorespiratory arrest.</li>
+     <li><span class="t c">Check</span> These figures come from 2004–2009 papers. In-hospital survival has risen since, so quote them as the lecture's numbers.</li>
+    </ul>
+    <h3>Assessment structure</h3>
+    <p><span class="t l">Lecture</span> The rapid cardiopulmonary assessment has three phases: <b>clinical exam → classify severity → set priorities and act</b>.</p>
+    <table class="stack">
+     <thead><tr><th>Step</th><th>Content</th></tr></thead>
+     <tbody>
+      <tr><td>General: paediatric assessment triangle</td><td>Appearance, work of breathing, circulation to the skin. Done from the doorway.</td></tr>
+      <tr><td>Primary</td><td>Airway, Breathing, Circulation, Disability, Exposure</td></tr>
+      <tr><td>Secondary</td><td>SAMPLE history, focused exam, bedside glucose</td></tr>
+      <tr><td>Tertiary</td><td>Labs, X-rays, other tests</td></tr>
+     </tbody>
+    </table>
+    <p class="note"><span class="t l">Lecture</span> If a life-threatening problem appears at any point, start life-saving treatment and call for help at once.</p>
+   </div>
+   <div>
+    <figure class="fig" style="margin-top:12px">
+     <h4>Paediatric assessment triangle</h4>
+     <svg viewBox="-50 0 520 330" role="img" aria-label="Triangle with Appearance at the top, Work of breathing bottom left and Circulation to skin bottom right">
+      <polygon points="210,48 52,240 368,240" fill="var(--soft)" stroke="var(--lec)" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="210" cy="48" r="11" fill="var(--acc)"/><circle cx="52" cy="240" r="11" fill="var(--s1)"/><circle cx="368" cy="240" r="11" fill="var(--s3)"/>
+      <g font-family="Manrope,Inter,sans-serif" fill="var(--ink)" text-anchor="middle">
+       <text x="210" y="24" font-weight="800" font-size="17">Appearance</text>
+       <text x="210" y="168" font-size="13" fill="var(--mut)">General impression</text>
+       <text x="210" y="186" font-size="13" fill="var(--mut)">from the doorway</text>
+       <text x="52" y="274" font-weight="800" font-size="17">Work of breathing</text>
+       <text x="368" y="274" font-weight="800" font-size="17">Circulation to skin</text>
+      </g>
+      <g font-family="Inter,sans-serif" font-size="12" fill="var(--mut)">
+       <text x="232" y="42">tone, interaction,</text><text x="232" y="57">consolability, gaze, cry</text>
+       <text x="52" y="294" text-anchor="middle">noises, retractions,</text><text x="52" y="310" text-anchor="middle">position, flaring</text>
+       <text x="368" y="294" text-anchor="middle">pallor, mottling,</text><text x="368" y="310" text-anchor="middle">cyanosis</text>
+      </g>
+     </svg>
+     <table class="stack" style="margin-top:6px">
+      <thead><tr><th>Abnormal sides</th><th>Impression</th></tr></thead>
+      <tbody>
+       <tr><td>Work of breathing</td><td>Respiratory distress</td></tr>
+       <tr><td>Work of breathing + appearance</td><td>Respiratory failure</td></tr>
+       <tr><td>Circulation</td><td>Compensated shock</td></tr>
+       <tr><td>Circulation + appearance</td><td>Decompensated shock</td></tr>
+       <tr><td>Appearance only</td><td>CNS or metabolic problem</td></tr>
+       <tr><td>All three</td><td>Cardiopulmonary failure</td></tr>
+      </tbody>
+     </table>
+     <figcaption><span class="t l">Lecture</span> The triangle is the first step of the assessment. <span class="t g">Guideline</span> The impression table is standard paediatric emergency teaching (AAP / APLS), added here.</figcaption>
+    </figure>
+    <h3>A: airway</h3>
+    <ul><li><span class="t l">Lecture</span> Classify as <b>patent</b>, <b>maintainable without intubation</b>, or <b>not maintainable without intubation</b>.</li>
+     <li><span class="t l">Lecture</span> <b>Chest movement does not mean the airway is open.</b> Always <b>look</b> (chest and abdomen), <b>listen</b> (breath sounds, at the nose and mouth too) and <b>feel</b> (airflow).</li></ul>
+    <figure class="fig feat">
+   <h4>Increased work of breathing: where to look</h4>
+   <div class="fin"><div class="pic" style="--ar:16/9"><img src="img/paediatrics/pals-retractions.jpg" alt="Increased work of breathing: where to look"><button class="pin" data-n="1" style="left:49%;top:10%" aria-label="Feature 1">1</button><button class="pin" data-n="2" style="left:36%;top:40%" aria-label="Feature 2">2</button><button class="pin" data-n="3" style="left:43%;top:62%" aria-label="Feature 3">3</button></div>
+   <ol><li data-n="1"><span><b>Suprasternal tug</b> The notch above the breastbone sinks in on inspiration. A sign of upper airway obstruction or severe distress.</span></li><li data-n="2"><span><b>Intercostal retractions</b> The soft tissue between the ribs is pulled in. Children's compliant chest walls show this early.</span></li><li data-n="3"><span><b>Subcostal retractions</b> The skin below the rib cage sinks in as the diaphragm pulls hard.</span></li></ol></div>
+   <figcaption>Illustration generated for this site, labelled from the lecture. Also look for nasal flaring, grunting, head bobbing and the position of comfort. A tiring child may show <b>fewer</b> signs as they get worse.</figcaption>
+  </figure>
+    <h3>B: breathing</h3>
+    <ul>
+     <li><span class="t l">Lecture</span> Minute ventilation = tidal volume × respiratory rate.</li>
+     <li><span class="t l">Lecture</span> Assess <b>rate</b>, <b>work of breathing</b>, <b>air entry</b>, and <b>skin colour and temperature</b>. A rate over 60/min is a warning at any age.</li>
+     <li><span class="t l">Lecture</span> <b>Exception:</b> a child can be very ill <b>without</b> signs of distress, for example the floppy, exhausted or neuromuscular child, or one with central hypoventilation. A quiet child is not necessarily well.</li>
+     <li><span class="t g">Guideline</span> ERC 2025: target SpO2 <b>94–98%</b> in previously healthy children, on the lowest FiO2. Avoid sustained 100% except in CO poisoning.</li>
+    </ul>
+   </div>
+  </div>
+
+  <h3>Normal values by age</h3>
+  <div class="figrow">
+   <figure class="fig">
+    <h4>Normal heart and breathing rates</h4>
+    <div class="cv"><canvas data-chart="vitals" role="img" aria-label="Normal heart rate and respiratory rate ranges by age, from the table below"></canvas></div>
+    <figcaption><span class="t g">Guideline</span> ERC 2025 ranges, labelled on each bar. Both fall steadily with age; a rate over 60/min is a warning at any age.</figcaption>
+   </figure>
+   <figure class="fig">
+    <h4>Minimum systolic BP: formula vs ERC table</h4>
+    <div class="cv"><canvas data-chart="sbp" role="img" aria-label="Lecture formula 70 plus 2 times age gives higher values than the ERC 5th centile, by 10 mmHg at age 10"></canvas></div>
+    <figcaption><span class="t l">Lecture</span> formula vs <span class="t g">Guideline</span> 5th centile. The gap widens with age: 90 vs 80 mmHg at 10 years.</figcaption>
+   </figure>
+  </div>
+  <div class="scroll">
+  <table>
+   <thead><tr><th>Age</th><th>1 month</th><th>1 year</th><th>2 years</th><th>5 years</th><th>10 years</th><th>18 years</th></tr></thead>
+   <tbody>
+    <tr><td>Resp. rate (/min)</td><td>25–60</td><td>20–50</td><td>18–40</td><td>17–30</td><td>14–25</td><td>12–20</td></tr>
+    <tr><td>Heart rate (/min)</td><td>110–180</td><td>100–170</td><td>90–160</td><td>70–140</td><td>60–120</td><td>60–100</td></tr>
+    <tr><td>Systolic BP 5th centile</td><td>50</td><td>70</td><td>73</td><td>75</td><td>80</td><td>90</td></tr>
+    <tr><td>Systolic BP 50th centile</td><td>75</td><td>95</td><td>98</td><td>100</td><td>110</td><td>120</td></tr>
+   </tbody>
+  </table></div>
+  <p class="note"><span class="t l">Lecture</span> The lecture shows these ERC 2021 rate tables. It also teaches the rule of thumb for minimum systolic BP: <b>neonate 60, 1 month to 1 year 70, over 1 year 70 + 2 × age (years)</b>. <span class="t g">Guideline</span> Rates and BP from the ERC 2025 table. <span class="t c">Check</span> The formula sits slightly above the ERC 5th centiles in older children: at 10 years it gives 90 mmHg against 80 in the table. Use the formula for exam questions written in that style.</p>
+
+  <div class="cols">
+   <div>
+    <h3>C: circulation</h3>
+    <ul>
+     <li><span class="t l">Lecture</span> Cardiac output = stroke volume × heart rate.</li>
+     <li><span class="t l">Lecture</span> A child's absolute output is tiny (newborn stroke volume about 1.5 mL/kg), but the cardiac index is high: <b>300 mL/min/kg in the newborn</b>, 100 in a schoolchild, 70–80 in an adult.</li>
+     <li><span class="t l">Lecture</span> Children raise output mainly by <b>raising heart rate</b>, not stroke volume. Compensation: tachycardia, then rising systemic vascular resistance. Stroke volume rises very little.</li>
+     <li><span class="t l">Lecture</span> Perfusion: <b>peripheral vs central pulses</b>, <b>capillary refill</b> (about 2 s in a warm room), skin temperature and colour (pink, mottled, cyanotic), <b>level of consciousness</b>, and <b>urine output</b> (normally 1–2 mL/kg/h, reflecting renal blood flow and GFR).</li>
+     <li><span class="t l">Lecture</span> In the haemorrhage model, BP holds up while cardiac output falls, because SVR rises. When compensation fails, BP drops: <b>decompensated shock</b>. Continued deterioration can become irreversible.</li>
+    </ul>
+    <figure class="fig feat">
+   <h4>Poor perfusion: what shock looks like at the bedside</h4>
+   <div class="fin"><div class="pic" style="--ar:16/9"><img src="img/paediatrics/pals-perfusion.jpg" alt="Poor perfusion: what shock looks like at the bedside"><button class="pin" data-n="1" style="left:14%;top:37%" aria-label="Feature 1">1</button><button class="pin" data-n="2" style="left:57%;top:30%" aria-label="Feature 2">2</button><button class="pin" data-n="3" style="left:83%;top:68%" aria-label="Feature 3">3</button></div>
+   <ol><li data-n="1"><span><b>Mottled skin</b> A lace-like bluish pattern, often on the legs: blood is being diverted away from the skin.</span></li><li data-n="2"><span><b>Prolonged capillary refill</b> Press on the sternum (or a fingertip) for 5 seconds: colour should return in about 2 seconds or less in a warm room.</span></li><li data-n="3"><span><b>Cool, pale or blue peripheries</b> Cold hands and feet with weak peripheral pulses come before the blood pressure falls.</span></li></ol></div>
+   <figcaption>Illustration generated for this site, labelled from the lecture. Tachycardia, low urine output and an altered level of consciousness complete the picture. <b>Hypotension comes last.</b></figcaption>
+  </figure>
+    <figure class="fig">
+     <h4>Why hypotension is a late sign</h4>
+     <div class="cv"><canvas data-chart="comp" role="img" aria-label="Schematic: as blood loss rises, heart rate climbs and cardiac output falls while blood pressure stays flat until about 30 percent loss, then drops"></canvas></div>
+     <figcaption><b>Schematic, illustrative values (% of baseline), not measured data.</b> <span class="t l">Lecture</span> haemorrhage model: heart rate and vascular resistance hold BP up while output falls. BP drops only once compensation fails.</figcaption>
+    </figure>
+   </div>
+   <div>
+    <h3>Shock</h3>
+    <table class="stack">
+     <thead><tr><th>Type</th><th>Examples</th></tr></thead>
+     <tbody>
+      <tr><td>Hypovolaemic</td><td>Diarrhoea and vomiting, haemorrhage, burns</td></tr>
+      <tr><td>Distributive</td><td>Septic, anaphylactic, neurogenic</td></tr>
+      <tr><td>Cardiogenic</td><td>Myocarditis, congenital heart disease, <b>arrhythmias</b></td></tr>
+      <tr><td>Obstructive <span class="t g">Guideline</span></td><td>Tension pneumothorax, tamponade, PE, duct-dependent lesions</td></tr>
+     </tbody>
+    </table>
+    <table class="stack" style="margin-top:12px">
+     <thead><tr><th>Phase</th><th>Signs</th></tr></thead>
+     <tbody>
+      <tr><td>Early (compensated)</td><td>Tachycardia, signs of poor tissue perfusion. <b>BP normal.</b></td></tr>
+      <tr><td>Late (decompensated)</td><td>Obtundation, low urine output, thready central pulses, <b>falling BP</b></td></tr>
+      <tr><td>Cardiorespiratory failure</td><td>Failing ventilation, oxygenation and perfusion: <b>gasping, bradycardia</b>, then arrest</td></tr>
+     </tbody>
+    </table>
+    <p class="note"><span class="t l">Lecture</span> Outcomes: compensated shock usually means intact survival. Late shock risks multi-organ failure or delayed death. Arrest risks death.</p>
+   </div>
+  </div>
+
+  <div class="cols">
+   <div>
+    <h3>D and E</h3>
+    <ul>
+     <li><span class="t l">Lecture</span> <b>D</b>: response to stimuli and pupils. A frightened child or a panic attack can make the response unreliable. Quick scale: <b>AVPU</b>.</li>
+     <li><span class="t l">Lecture</span> <b>E</b>: undress the child <b>completely</b> and examine everything.</li>
+     <li><span class="t l">Lecture</span> History: <b>AMPLE</b>: Allergies, Medication for chronic illness, Past history, Last meal (vomiting, aspiration, poisoning, allergy risk), Events and environment.</li>
+     <li><span class="t g">Guideline</span> ERC 2025: treat seizures and hypoglycaemia promptly as part of ABCDE.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Severity classes and what to do</h3>
+    <table class="stack">
+     <thead><tr><th>Class</th><th>Action</th></tr></thead>
+     <tbody>
+      <tr><td>Stable</td><td>Start investigations and specific treatment. Reassess often.</td></tr>
+      <tr><td>Potential respiratory failure</td><td>Stays with parents in a position of comfort. O2 as tolerated, nil by mouth, pulse oximetry, possibly ECG monitor.</td></tr>
+      <tr><td>Probable respiratory failure</td><td>Separate from parents. Control the airway, <b>100% O2</b>, nil by mouth, oximetry, ECG monitor, <b>vascular access</b>.</td></tr>
+      <tr><td>Shock</td><td>Airway and effective ventilation, 100% O2, vascular access, monitor ECG and urine output, consider inotropes.</td></tr>
+      <tr><td>Cardiorespiratory failure</td><td>Open the airway, ventilate, 100% O2, vascular access, monitor, reassess for respiratory failure and shock.</td></tr>
+      <tr><td>Respiratory or cardiorespiratory arrest</td><td>Resuscitate (PLS algorithm).</td></tr>
+     </tbody>
+    </table>
+    <p class="note"><span class="t c">Check</span> The "100% O2" in the lecture matches the first minutes of a critical emergency. Once SpO2 is measurable, ERC 2025 titrates to 94–98%.</p>
+   </div>
+  </div>
+
+  <div class="cols">
+   <div>
+    <h3>Fluids and weight</h3>
+    <ul>
+     <li><span class="t l">Lecture</span> Fluid <b>bolus 10 mL/kg over 15–20 min</b> (syringe driver or syringe), then <b>reassess after every bolus</b>. Repeat if perfusion is still poor.</li>
+     <li><span class="t l">Lecture</span> Weight when unknown: <b>Broselow tape</b> or <b>2 × (age + 4)</b> kg.</li>
+     <li><span class="t g">Guideline</span> ERC 2025: isotonic crystalloid 10 mL/kg for hypovolaemic, distributive or obstructive shock. Up to 40–60 mL/kg may be needed in the first hour. Start vasoactives <b>by 30–40 mL/kg</b> at the latest (noradrenaline first-line vasopressor, adrenaline first-line inotrope). Cardiogenic shock: smaller boluses (about 5 mL/kg). Haemorrhage: no more than 20 mL/kg crystalloid, then blood. Sepsis: antibiotics within 1 h.</li>
+     <li><span class="t g">Guideline</span> ERC 2025 prefers the weight from parents, or a length-based tape corrected for build, over age formulas.</li>
+    </ul>
+   </div>
+   <figure class="fig">
+    <h4>Fluid loop in shock</h4>
+<pre class="mermaid">
+flowchart TD
+  A["Shock recognised"] --> B["O2, IV or IO access,<br/>monitor ECG and urine output"]
+  B --> C["Bolus 10 mL/kg isotonic crystalloid<br/>over 15–20 min"]
+  C --> D(["Reassess:<br/>perfusion better?"])
+  D -- Yes --> E["Monitor, treat the cause"]
+  D -- No --> F(["Given 30–40 mL/kg?"])
+  F -- No --> C
+  F -- Yes --> G["Start vasoactives<br/>noradrenaline / adrenaline"]
+  classDef q fill:#fff4ef,stroke:#e0533f,color:#151a26
+  class D,F q
+</pre>
+    <figcaption><span class="t l">Lecture</span> bolus and reassess, <span class="t g">Guideline</span> ERC 2025 vasoactive threshold. Cardiogenic shock: about 5 mL/kg. Haemorrhage: no more than 20 mL/kg crystalloid, then blood.</figcaption>
+   </figure>
+  </div>
+
+  <h3>Resuscitation quick facts (ERC 2025)</h3>
+  <div class="tiles">
+   <div class="tile"><b>5 → 15:2</b><span>5 rescue breaths, then 15 compressions : 2 breaths</span></div>
+   <div class="tile"><b>100–120</b><span>compressions per minute, ⅓ chest depth, max 6 cm</span></div>
+   <div class="tile"><b>3–5 min</b><span>between adrenaline doses, IV/IO (dose: see a formulary)</span></div>
+   <div class="tile"><b>4 J/kg</b><span>shock for VF / pulseless VT</span></div>
+  </div>
+  <ul>
+   <li><span class="t g">Guideline</span> 30:2 for lay rescuers not trained in paediatric BLS.</li>
+   <li><span class="t l">Lecture</span> Guidelines are updated every 5 years: ILCOR 2005, ERC 2010, ERC 2021. <span class="t g">Guideline</span> The current edition is ERC 2025 (October 2025).</li>
+  </ul>
+ 
+</div>
+<script type="application/json" class="topic-data">
+{
+ "terms": [
+  [
+   "ECPR: Evaluarea Cardio-Pulmonară Rapidă",
+   "<b>False friend.</b> In English, ECPR means <i>extracorporeal CPR</i>. Never write it in an English exam.",
+   "Rapid cardiopulmonary assessment"
+  ],
+  [
+   "Insuficiență respiratorie (IR)",
+   "Failure, not just distress",
+   "Respiratory failure"
+  ],
+  [
+   "Detresă respiratorie",
+   "Increased work of breathing",
+   "Respiratory distress"
+  ],
+  [
+   "Șoc compensat / decompensat",
+   "Decompensated = hypotensive",
+   "Compensated / decompensated (hypotensive) shock"
+  ],
+  [
+   "Insuficiență cardio-respiratorie",
+   "Pre-arrest state",
+   "Cardiorespiratory failure"
+  ],
+  [
+   "SR / SCR (stop respirator / stop cardio-respirator)",
+   "Lecture abbreviations",
+   "Respiratory arrest / cardiorespiratory (cardiac) arrest"
+  ],
+  [
+   "DV = VC × FR",
+   "Debit ventilator, volum curent, frecvență respiratorie",
+   "Minute ventilation = tidal volume × respiratory rate"
+  ],
+  [
+   "DC = VB × AV",
+   "Debit cardiac, volum bătaie, <b>alura ventriculară</b> (literally \"ventricular rate\")",
+   "Cardiac output = stroke volume × heart rate"
+  ],
+  [
+   "TA (tensiune arterială)",
+   "",
+   "Blood pressure (BP)"
+  ],
+  [
+   "Timp de reumplere capilară",
+   "",
+   "Capillary refill time (CRT)"
+  ],
+  [
+   "TADN: Treaz, Apel, Durere, Nu răspunde",
+   "Romanian version of the consciousness scale",
+   "AVPU: Alert, Voice, Pain, Unresponsive"
+  ],
+  [
+   "AMPLE",
+   "The lecture uses AMPLE. English courses usually teach SAMPLE, which adds Signs/Symptoms",
+   "AMPLE / SAMPLE history"
+  ],
+  [
+   "ml/kgc/h",
+   "kgc = kilogram corp (body weight)",
+   "mL/kg/h"
+  ],
+  [
+   "SDA (in \"diaree și SDA peste 10%\")",
+   "Sindrom de deshidratare acută. So the \"SDA curs\" lecture is probably on <b>acute dehydration</b>, not diarrhoea",
+   "Acute dehydration (>10% = severe)"
+  ],
+  [
+   "Abord vascular",
+   "",
+   "Vascular (IV/IO) access"
+  ],
+  [
+   "NPO",
+   "Same as English (nil per os)",
+   "Nil by mouth"
+  ],
+  [
+   "Cameră de gardă",
+   "",
+   "Emergency department"
+  ],
+  [
+   "Injectomat",
+   "",
+   "Syringe driver / pump"
+  ],
+  [
+   "Obnubilare",
+   "",
+   "Obtundation"
+  ],
+  [
+   "Pulsuri filiforme",
+   "",
+   "Thready pulses"
+  ],
+  [
+   "Sugar / preșcolar / NN (nou-născut)",
+   "",
+   "Infant / preschool child / neonate"
+  ],
+  [
+   "Gaspuri",
+   "",
+   "Gasping (agonal) respirations"
+  ]
+ ],
+ "cards": [
+  [
+   "Typical mechanism of paediatric cardiac arrest vs adult?",
+   "Children: hypoxaemic arrest, the end point of respiratory failure or shock. Adults: arrhythmogenic.",
+   "c01"
+  ],
+  [
+   "Survival after correctly resuscitated respiratory arrest vs cardiorespiratory arrest (lecture)?",
+   "Respiratory arrest 70–90%. Cardiorespiratory arrest 7–11%, so cardiorespiratory arrest is about 10 times worse.",
+   "c02"
+  ],
+  [
+   "Share of paediatric out-of-hospital arrests in VF?",
+   "About 5–15%.",
+   "c03"
+  ],
+  [
+   "Three phases of the rapid cardiopulmonary assessment?",
+   "Clinical exam, classify severity, set priorities and act.",
+   "c04"
+  ],
+  [
+   "What are the three airway categories?",
+   "Patent; maintainable without intubation; not maintainable without intubation.",
+   "c05"
+  ],
+  [
+   "Why \"look, listen, feel\"?",
+   "Chest movement does not prove the airway is open. You need to see movement, hear breath sounds (at the nose and mouth too) and feel airflow.",
+   "c06"
+  ],
+  [
+   "Minimum systolic BP formula (lecture)?",
+   "Neonate 60; 1 month–1 year 70; over 1 year 70 + 2 × age in years.",
+   "c07"
+  ],
+  [
+   "Minimum systolic BP in a 3.5-year-old?",
+   "70 + 2 × 3.5 = 77 mmHg.",
+   "c08"
+  ],
+  [
+   "How does a child raise cardiac output?",
+   "Mainly by raising heart rate. Stroke volume can rise very little. Then systemic vascular resistance rises.",
+   "c09"
+  ],
+  [
+   "Normal urine output in a child?",
+   "1–2 mL/kg/h.",
+   "c10"
+  ],
+  [
+   "Normal capillary refill?",
+   "About 2 seconds or less, in a warm environment.",
+   "c11"
+  ],
+  [
+   "Early vs late signs of shock?",
+   "Early: tachycardia and poor perfusion, with normal BP. Late: obtundation, low urine output, thready central pulses, hypotension.",
+   "c12"
+  ],
+  [
+   "Signs of cardiorespiratory failure?",
+   "Gasping, bradycardia, cyanosis or poor perfusion. Arrest is imminent.",
+   "c13"
+  ],
+  [
+   "Four classes of shock?",
+   "Hypovolaemic, distributive (septic, anaphylactic, neurogenic), cardiogenic (including arrhythmias), obstructive.",
+   "c14"
+  ],
+  [
+   "Fluid bolus in paediatric shock?",
+   "10 mL/kg isotonic crystalloid over about 15–20 min, reassessing after each bolus. ERC 2025: vasoactives by 30–40 mL/kg; 5 mL/kg in cardiogenic shock; max 20 mL/kg crystalloid in haemorrhage.",
+   "c15"
+  ],
+  [
+   "Weight estimate formula from the lecture?",
+   "2 × (age + 4) kg, or a Broselow tape. ERC 2025 prefers the parent-reported weight or a length-based tape.",
+   "c16"
+  ],
+  [
+   "AMPLE?",
+   "Allergies, Medication, Past history, Last meal, Events/environment.",
+   "c17"
+  ],
+  [
+   "Normal RR and HR at 1 year (ERC)?",
+   "RR 20–50, HR 100–170.",
+   "c18"
+  ],
+  [
+   "ERC 2025 SpO2 target in a previously healthy child?",
+   "94–98%, on the lowest FiO2. Avoid sustained 100%, except in CO poisoning.",
+   "c19"
+  ]
+ ],
+ "quiz": [
+  {
+   "id": "q01",
+   "q": "A preschool boy aged 3.5 has diarrhoea with dehydration over 10%. What is his minimum acceptable systolic BP?",
+   "o": [
+    "60 mmHg",
+    "66 mmHg",
+    "70 mmHg",
+    "77 mmHg"
+   ],
+   "a": 3,
+   "e": "70 + 2 × age = 70 + 7 = 77 mmHg. This is the lecture's own example."
+  },
+  {
+   "id": "q02",
+   "q": "Which is a LATE sign of shock in a child?",
+   "o": [
+    "Tachycardia",
+    "Prolonged capillary refill",
+    "Hypotension",
+    "Cool peripheries"
+   ],
+   "a": 2,
+   "e": "Children hold their BP up by raising heart rate and SVR. When BP falls, the shock is decompensated."
+  },
+  {
+   "id": "q03",
+   "q": "Why does chest wall movement not confirm a patent airway?",
+   "o": [
+    "Children breathe abdominally",
+    "In obstruction the chest can move without airflow",
+    "Infants have a compliant chest that always moves",
+    "It does confirm patency"
+   ],
+   "a": 1,
+   "e": "In an obstructed airway, effort can move the chest and abdomen with no air entering. Look, listen and feel."
+  },
+  {
+   "id": "q04",
+   "q": "A child has \"probable respiratory failure\". Which action belongs to this class and not to \"potential\" respiratory failure?",
+   "o": [
+    "Keep the child with the parents in a position of comfort",
+    "O2 as tolerated",
+    "Separate from parents, 100% O2 and vascular access",
+    "Pulse oximetry"
+   ],
+   "a": 2,
+   "e": "Potential: stay with the parents, comfort position, O2 as tolerated. Probable: take control of the airway, give 100% O2, get vascular access, cardiac monitoring."
+  },
+  {
+   "id": "q05",
+   "q": "Compared with adults, the cardiac index of a newborn is:",
+   "o": [
+    "Lower (about 30 mL/min/kg)",
+    "Similar (70–80 mL/min/kg)",
+    "About 300 mL/min/kg",
+    "Not measurable"
+   ],
+   "a": 2,
+   "e": "Newborn about 300, schoolchild about 100, adult 70–80 mL/min/kg."
+  },
+  {
+   "id": "q06",
+   "q": "ERC 2025 fluid strategy in septic shock:",
+   "o": [
+    "20 mL/kg boluses, no limit",
+    "10 mL/kg boluses with reassessment; start vasoactives by 30–40 mL/kg",
+    "No fluids, start noradrenaline",
+    "5 mL/kg boluses only"
+   ],
+   "a": 1,
+   "e": "10 mL/kg isotonic crystalloid boluses with reassessment after each. Up to 40–60 mL/kg may be needed. Start vasoactives (noradrenaline first) after 3–4 boluses at the latest."
+  },
+  {
+   "id": "q07",
+   "q": "In an English-language exam, \"ECPR\" means:",
+   "o": [
+    "Rapid cardiopulmonary assessment",
+    "Extracorporeal CPR",
+    "Emergency cardiopulmonary resuscitation protocol",
+    "Early cardiac pacing"
+   ],
+   "a": 1,
+   "e": "A Romanian–English false friend. The Romanian ECPR (evaluarea cardio-pulmonară rapidă) is the rapid cardiopulmonary assessment."
+  }
+ ],
+ "src": [
+  [
+   "Lecture",
+   ""
+  ],
+  [
+   "ERC Guidelines 2025: Paediatric Life Support. Djakow J et al. Resuscitation 2025;215 Suppl 1:110767.",
+   "https://pubmed.ncbi.nlm.nih.gov/41117571/"
+  ],
+  [
+   "Resuscitation Council UK summary of ERC 2025 PLS.",
+   "https://www.resus.org.uk/node/36439"
+  ],
+  [
+   "ERC Guidelines 2021: Paediatric Life Support. Van de Voorde P et al. Resuscitation 2021.",
+   ""
+  ],
+  [
+   "Donoghue AJ et al. Out-of-hospital pediatric cardiac arrest. Ann Emerg Med 2005;46:512-22.",
+   ""
+  ],
+  [
+   "Atkins DL et al. ROC Epistry: OHCA in children. Circulation 2009;119:1484-91.",
+   ""
+  ]
+ ],
+ "cases": [
+  {
+   "intro": "A 3-month-old infant comes to the emergency department after several days of diarrhoea and vomiting. On examination: gasping respirations, generalised cyanosis, heart rate 65/min. (The lecture's own case.)",
+   "steps": [
+    [
+     "What is the severity class?",
+     "Cardiorespiratory failure: gasping, cyanosis and bradycardia mean arrest is imminent. Open the airway, ventilate, 100% O2, vascular access, monitor. ERC 2025: if HR is under 60/min with poor perfusion despite ventilation, start chest compressions."
+    ],
+    [
+     "After intubation and ventilation with FiO2 100%: HR 180/min, systolic BP 40 mmHg, central pink but peripheral cyanosis, no palpable peripheral pulses, GCS 6. What is his physiological status?",
+     "Decompensated (hypotensive) shock, almost certainly hypovolaemic from the gastrointestinal losses. The minimum systolic BP for a 1–12-month-old is about 70 mmHg."
+    ],
+    [
+     "What do you give, and how?",
+     "A fluid bolus of 10 mL/kg isotonic crystalloid over 15–20 min (syringe or syringe driver), then reassess. His weight is unknown, so use a Broselow tape (or the lecture's formula; ERC 2025 prefers a length-based method)."
+    ],
+    [
+     "Vital signs improve, but peripheral hypoperfusion persists. Next?",
+     "Repeat the bolus and get a chest X-ray (looking for overload, heart size, pneumonia). Under ERC 2025, if 30–40 mL/kg doesn't restore perfusion, start vasoactive drugs. Check glucose and electrolytes."
+    ]
+   ],
+   "title": "3-month-old after diarrhoea and vomiting"
+  },
+  {
+   "title": "18-month-old with fast breathing",
+   "intro": "An 18-month-old boy has had a cough and fever for 3 days. In the emergency department he is sitting on his mother's lap, alert but miserable. RR 64/min with subcostal and intercostal retractions, nasal flaring and grunting. SpO2 89% in air. HR 165/min, capillary refill 2 s, warm peripheries.",
+   "steps": [
+    [
+     "What does the paediatric assessment triangle tell you from the doorway?",
+     "Abnormal work of breathing with a normal appearance (alert, interactive) and normal circulation to the skin: respiratory distress. ABCDE next."
+    ],
+    [
+     "How do you classify his severity, and what do you do?",
+     "Hypoxaemia (SpO2 89%) with grunting and marked retractions makes this probable respiratory failure. Give oxygen, titrated to SpO2 94–98% (ERC 2025), nil by mouth, pulse oximetry and ECG monitoring, and secure vascular access. The lecture keeps the child with the parent while he is only at risk; once failure is probable, the team takes over."
+    ],
+    [
+     "What is his minimum acceptable systolic BP?",
+     "70 + 2 × 1.5 = 73 mmHg (the lecture's formula)."
+    ],
+    [
+     "Forty minutes later he is drowsy and floppy, RR has fallen to 22/min with fewer retractions, HR is 95/min. Improving?",
+     "No. A falling rate and less effort in a child who is getting drowsy means exhaustion, not recovery. Together with a falling heart rate, this is cardiorespiratory failure and arrest is close. The lecture's warning: a quiet child is not necessarily well."
+    ],
+    [
+     "What now?",
+     "Call for senior help. Open the airway and support breathing with bag-mask ventilation and high-flow oxygen, prepare for intubation, keep monitoring, and reassess ABCDE. If the heart rate falls below 60/min with poor perfusion despite good ventilation, start chest compressions (ERC 2025)."
+    ]
+   ]
+  }
+ ]
+}
+</script>
